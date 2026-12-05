@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mariyam's Kathu Kuthu Ceremony</title>
+
+<!-- Site Identity -->
+<link rel="icon" type="image/jpeg"
+      href="https://ainglobaltech.com/wp-content/uploads/2026/12/AINAN-EAR-PIERCING-CEREMONY.jpg">
+
+<meta name="description" content="Join us in celebrating Mariyam's Kathu Kuthu Ceremony on 19 December 2026.">
+
+<link rel="icon"
+href="https://ainglobaltech.com/wp-content/uploads/2026/12/AINAN-EAR-PIERCING-CEREMONY.jpg">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mariyam's Kathu Kuthu Ceremony">
+<meta property="og:description" content="Join us in celebrating Mariyam's Kathu Kuthu Ceremony.">
+<meta property="og:image"
+content="https://ainglobaltech.com/wp-content/uploads/2026/12/AINAN-EAR-PIERCING-CEREMONY.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mariyam's Kathu Kuthu Ceremony">
+<meta name="twitter:image"
+content="https://ainglobaltech.com/wp-content/uploads/2026/12/AINAN-EAR-PIERCING-CEREMONY.jpg">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#fff5f8,#ffdce8,#ffc1d6,#ff9fc1);
+overflow-x:hidden;
+}
+
+/* OPENING SCREEN */
+
+#welcome{
+position:fixed;
+inset:0;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(180deg,#fff5f8,#ffdce8,#ffc1d6,#ff9fc1);
+z-index:9999;
+overflow:hidden;
+}
+
+#hearts{
+position:absolute;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    opacity:0;
+    pointer-events:none;
+    animation:heartFloat 4s ease-out forwards;
+    filter:drop-shadow(0 0 8px rgba(255,0,80,.5));
+}
+
+@keyframes heartFloat{
+
+    0%{
+        opacity:0;
+        transform:translateY(0) scale(0.3) rotate(0deg);
+    }
+
+    15%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:1;
+        transform:
+            translateY(-150px)
+            translateX(-20px)
+            scale(1);
+    }
+
+    100%{
+        opacity:0;
+        transform:
+            translateY(-450px)
+            translateX(40px)
+            scale(1.8)
+            rotate(25deg);
+    }
+}
+
+.ear-opening{
+position:relative;
+text-align:center;
+cursor:pointer;
+padding:20px;
+animation:floatEar 4s ease-in-out infinite;
+}
+
+@keyframes floatEar{
+50%{
+transform:translateY(-12px);
+}
+}
+
+.glow-ring{
+position:absolute;
+left:50%;
+top:40%;
+width:180px;
+height:180px;
+border:4px solid rgba(255,255,255,.8);
+border-radius:50%;
+transform:translate(-50%,-50%);
+animation:ringPulse 2.5s infinite;
+}
+
+.ring2{
+animation-delay:0s;
+}
+
+@keyframes ringPulse{
+    0%{
+        transform:translate(-50%,-50%) scale(.6);
+        opacity:1;
+    }
+
+    70%{
+        opacity:.6;
+    }
+
+    100%{
+        transform:translate(-50%,-50%) scale(1.8);
+        opacity:0;
+    }
+}
+
+/* ===============================
+   MOBILE GLOW RING SUPPORT
+================================ */
+
+@media (max-width:768px){
+
+    .glow-ring{
+        width:140px;
+        height:140px;
+        border-width:3px;
+    }
+
+    .earing svg{
+        width:140px;
+        height:180px;
+    }
+
+    .ear-title{
+        font-size:26px;
+    }
+}
+
+@media (max-width:480px){
+
+    .glow-ring{
+        width:115px;
+        height:115px;
+        border-width:2px;
+        top:40%;
+    }
+
+    .earing svg{
+        width:110px;
+        height:150px;
+    }
+
+    .ear-title{
+        font-size:22px;
+    }
+
+    .tap{
+        font-size:13px;
+        letter-spacing:2px;
+    }
+
+    .ear-opening{
+        padding:10px;
+    }
+}
+
+@media (max-width:360px){
+
+    .glow-ring{
+        width:95px;
+        height:95px;
+    }
+
+    .earing svg{
+        width:90px;
+        height:125px;
+    }
+
+    .ear-title{
+        font-size:18px;
+    }
+}
+
+
+.earing{
+position:relative;
+z-index:2;
+}
+
+.earing svg{
+overflow:visible;
+animation:swing 3s ease-in-out infinite;
+filter:drop-shadow(0 0 15px rgba(255,215,0,.6));
+}
+
+@keyframes swing{
+0%,100%{
+transform:rotate(-4deg);
+}
+50%{
+transform:rotate(4deg);
+}
+}
+
+.glitter{
+animation:twinkle 2s infinite;
+transform-origin:center;
+}
+
+@keyframes twinkle{
+0%,100%{
+opacity:.2;
+transform:scale(.7);
+}
+50%{
+opacity:1;
+transform:scale(1.2);
+}
+}
+
+.ear-title{
+margin-top:20px;
+font-family:'Cinzel',serif;
+font-size:34px;
+color:#b03060;
+}
+
+.tap{
+margin-top:20px;
+font-weight:600;
+letter-spacing:4px;
+color:#b03060;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+50%{opacity:.4;}
+}
+
+.opening-ear{
+animation:goldReveal 2.8s forwards;
+}
+
+@keyframes goldReveal{
+
+0%{
+transform:translateY(-250px) scale(.3);
+opacity:0;
+}
+
+20%{
+transform:translateY(0) scale(1);
+opacity:1;
+}
+
+40%{
+transform:rotate(-8deg);
+}
+
+60%{
+transform:rotate(8deg);
+}
+
+80%{
+transform:scale(2);
+filter:drop-shadow(0 0 40px gold);
+}
+
+100%{
+transform:scale(8);
+opacity:0;
+filter:blur(12px);
+}
+
+}
+
+/* MAIN CONTENT */
+
+#main{
+display:none;
+opacity:0;
+padding:20px;
+}
+
+.show{
+animation:reveal 1.2s forwards;
+}
+
+@keyframes reveal{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.card{
+max-width:900px;
+margin:auto;
+background:#fff;
+border-radius:25px;
+padding:40px 25px;
+text-align:center;
+box-shadow:0 15px 40px rgba(233,30,99,.15);
+border:3px solid #ffd1e0;
+}
+
+.flower{
+font-size:34px;
+color:#b03060;
+font-family:'Amiri',serif;
+font-weight:700;
+margin-bottom:15px;
+}
+
+.invite{
+margin-top:15px;
+letter-spacing:4px;
+font-weight:600;
+color:#d85b8b;
+}
+
+.names{
+font-family:'Cinzel',serif;
+font-size:60px;
+color:#b03060;
+margin-top:10px;
+}
+
+.quote{
+max-width:650px;
+margin:25px auto;
+line-height:1.8;
+color:#666;
+}
+
+.section{
+margin-top:35px;
+padding-top:25px;
+border-top:1px solid #ffd1e0;
+}
+
+.title{
+color:#b03060;
+margin-bottom:15px;
+}
+
+.date{
+font-weight:600;
+margin:10px 0;
+color:#8e3c63;
+}
+
+.place{
+line-height:1.8;
+color:#666;
+}
+
+.btn{
+display:inline-block;
+margin-top:18px;
+padding:12px 24px;
+border-radius:30px;
+text-decoration:none;
+color:#fff;
+font-weight:600;
+background:linear-gradient(135deg,#ff6fa5,#e91e63);
+box-shadow:0 5px 15px rgba(233,30,99,.35);
+}
+
+.royal-photo{
+position:relative;
+width:280px;
+height:280px;
+margin:25px auto;
+}
+
+.royal-photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:50%;
+border:8px solid #ff85b3;
+box-shadow:0 0 35px rgba(255,133,179,.35);
+}
+
+.crown{
+position:absolute;
+top:-20px;
+left:50%;
+transform:translateX(-50%);
+font-size:32px;
+color:#b03060;
+}
+
+.count{
+display:flex;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.box{
+min-width:90px;
+padding:15px;
+background:#fff;
+border-radius:12px;
+border:2px solid #ff85b3;
+box-shadow:0 5px 15px rgba(233,30,99,.15);
+}
+
+.box span{
+display:block;
+font-size:26px;
+font-weight:700;
+color:#e91e63;
+}
+
+.footer{
+margin-top:35px;
+font-size:18px;
+color:#b03060;
+font-weight:600;
+}
+
+@media(max-width:768px){
+
+.names{
+font-size:42px;
+}
+
+.royal-photo{
+width:220px;
+height:220px;
+}
+
+.ear-title{
+font-size:28px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="welcome">
+
+<div id="hearts"></div>
+
+<div class="ear-opening" onclick="openCard()">
+
+<div class="glow-ring"></div>
+<div class="glow-ring ring2"></div>
+
+<div class="earing">
+
+<svg viewBox="0 0 200 260" width="180" height="220">
+
+<defs>
+
+<linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#fff6c4"/>
+<stop offset="20%" stop-color="#ffe27a"/>
+<stop offset="50%" stop-color="#ffd04d"/>
+<stop offset="80%" stop-color="#d5a11e"/>
+<stop offset="100%" stop-color="#fff2a6"/>
+</linearGradient>
+
+<filter id="goldGlow">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+
+</defs>
+
+<circle cx="100" cy="35" r="16"
+fill="url(#goldGrad)"
+filter="url(#goldGlow)"/>
+
+<line x1="100" y1="50" x2="100" y2="75"
+stroke="#d4af37"
+stroke-width="6"/>
+
+<circle cx="100" cy="130" r="55"
+fill="none"
+stroke="url(#goldGrad)"
+stroke-width="12"/>
+
+<circle cx="100" cy="205" r="18"
+fill="#fffdf7"
+stroke="#d4af37"
+stroke-width="4"/>
+
+<polygon class="glitter"
+points="25,75 30,90 45,95 30,100 25,115 20,100 5,95 20,90"
+fill="#fffbd9"/>
+
+<polygon class="glitter"
+points="170,65 174,75 184,79 174,83 170,93 166,83 156,79 166,75"
+fill="#fffbd9"/>
+
+</svg>
+
+</div>
+
+<h1 class="ear-title">
+Mariyams's Kathu Kuthu
+</h1>
+
+<div class="tap">
+TAP TO OPEN
+</div>
+
+</div>
+
+</div>
+
+<div id="main">
+
+<div class="card">
+
+<div class="flower">
+بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+</div>
+
+<div class="invite">
+KATHU KUTHU CEREMONY
+</div>
+
+<div class="names">
+Mariyam
+</div>
+
+<p class="quote">
+"Children are among Allah's greatest blessings"
+<br>
+<p class="quote">
+"Alhamdulillah, Allah (SWT) has blessed us with our beloved daughter, Mariyam. We warmly invite you and your family to join us in celebrating her Kathu Kuthu Ceremony and to share in this joyous occasion. ✨
+
+<div class="section">
+
+<h2 class="title">
+Kathu Kuthu Ceremony
+</h2>
+
+<div class="date">
+19 December 2026 | 11:00 AM
+</div>
+
+<div class="place">
+Kasaragod<br>
+</div>
+
+<a href="https://maps.app.goo.gl/CwdsRQzvpnDmtNkH8"
+class="btn"
+target="_blank">
+📍 View Location
+</a>
+
+</div>
+
+<div class="section">
+
+<h2 class="title">
+
+<h2>Our Beloved Mariyam</h2>
+
+<style>
+.royal-photo {
+    width: 320px;
+    height: 450px;
+    margin: 20px auto;
+    overflow: hidden;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+.royal-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+</style>
+
+<div class="royal-photo">
+    <img src="https://ainglobaltech.com/wp-content/uploads/2026/12/Baby-Girl.jpg" alt="Mariyam">
+</div>
+<p class="quote">
+Join us in celebrating this precious milestone and shower our little one with your love, duas and blessings.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2 class="title">
+⏳ Countdown to the Ceremony
+</h2>
+
+<div class="count">
+
+<div class="box">
+<span id="days">0</span>
+Days
+</div>
+
+<div class="box">
+<span id="hours">0</span>
+Hours
+</div>
+
+<div class="box">
+<span id="mins">0</span>
+Minutes
+</div>
+
+<div class="box">
+<span id="secs">0</span>
+Seconds
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+JazakAllahu Khairan for Your Presence & Blessings
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function createHearts() {
+
+    const container = document.getElementById('hearts');
+
+    for (let i = 0; i < 60; i++) {
+
+        const heart = document.createElement('div');
+
+        heart.className = 'heart';
+
+        heart.innerHTML = '❤️';
+
+        heart.style.left = Math.random() * 100 + '%';
+        heart.style.bottom = '5%';
+        heart.style.fontSize = (20 + Math.random() * 40) + 'px';
+
+        // Different animation timing
+        heart.style.animationDuration = (2 + Math.random() * 2) + 's';
+
+        container.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 4000);
+    }
+}
+
+function openCard(){
+
+createHearts();
+
+document.querySelector('.ear-opening')
+.classList.add('opening-ear');
+
+setTimeout(()=>{
+
+document.getElementById('welcome').style.display='none';
+document.getElementById('main').style.display='block';
+
+setTimeout(()=>{
+document.getElementById('main').classList.add('show');
+},100);
+
+},2800);
+
+}
+
+const ceremony=new Date("December 19, 2026 11:00:00").getTime();
+
+setInterval(()=>{
+
+const now=new Date().getTime();
+const distance=ceremony-now;
+
+if(distance<0) return;
+
+document.getElementById('days').innerHTML=
+Math.floor(distance/(1000*60*60*24));
+
+document.getElementById('hours').innerHTML=
+Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById('mins').innerHTML=
+Math.floor((distance%(1000*60*60))/(1000*60));
+
+document.getElementById('secs').innerHTML=
+Math.floor((distance%(1000*60))/1000);
+
+},1000);
+
+</script>
+
+</body>
+</html>
